@@ -661,12 +661,20 @@ const projects = [
     category: "Personal Project",
     title: "Turf Booking Application",
     description:
-      "Developed a slot-based turf booking application using AI-assisted development tools, focusing on requirement framing, prompt iteration, logic validation, and end-to-end workflow design.",
-    bullets: [
-      "Explored end-to-end app building using AI tools, reinforcing skills in requirement framing, prompt engineering, and iterative development.",
+      "A web application that lets users discover, browse, and book sports turfs (football, cricket, badminton, and other multi-sport venues) in real time. Users can search turfs by city, sport, and price, view live slot availability for any date, and confirm bookings instantly with pay at venue removing the need for phone calls or manual coordination with venue owners. It also includes an admin panel for managing turfs and bookings, and an AI chat assistant that answers turf-related questions using real inventory data.",
+    bullets: [],
+    tech: [
+      "Next.js",
+      "Tailwind CSS",
+      "Rest API",
+      "Docker",
+      "PostgreSQL",
+      "Web API",
+      "RAG",
+      "Langchain",
+      "AI Agent",
     ],
-    tech: ["AI Tools"],
-    link: "https://greenarena.lovable.app",
+    link: "https://github.com/Sriman2202/sriman-portfolio.git",
   },
   {
     category: "Data Analytics",
