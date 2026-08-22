@@ -176,7 +176,7 @@ function BackToTop() {
 
 const journey = [
   { label: "Iamneo", period: "2025", active: false },
-  { label: "WNS Vuram", period: "Present", active: true },
+  { label: "WNS Vuram", period: "2026", active: true },
 ];
 
 function JourneyFlow() {
@@ -521,8 +521,8 @@ const experience = [
     logo: wns,
     role: "Associate Technical Consultant",
     company: "WNS Vuram",
-    period: "June 2025 – Present",
-    current: true,
+    period: "June 2025 – August 2026",
+    current: false,
     bullets: [
       "Application Development: Developed and enhanced low-code enterprise applications using the Appian platform, building workflows, process models, and business rules to automate end-to-end processes.",
       "UI/UX Design: Designed and configured responsive, user-friendly interfaces, reports, and dashboards using Appian SAIL components, ensuring a seamless user experience across devices.",
@@ -771,10 +771,10 @@ const certifications = [
     title: "Appian Certified Associate Developer",
     issuer: "Appian Corporation",
     awarded: "May 2026",
-    validThrough: "November 2027",
+    validThrough: "January 2028",
     description:
       "Certified in Appian application development, workflow automation, process modeling, and enterprise solution delivery.",
-    link: "https://community.appian.com/members/srimans634750?badge=cert&now=639153176207099277",
+    link: "https://community.appian.com/members/srimans634750-301841",
   },
   {
     logo: udemy,
