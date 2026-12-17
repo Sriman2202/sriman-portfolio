@@ -77,18 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sriman S — Associate Technical Consultant & Appian Developer" },
+      { title: "Sriman S — Demo Engineer & Appian Developer" },
       {
         name: "description",
         content:
-          "Portfolio of Sriman S — Associate Technical Consultant and Appian developer building enterprise workflow solutions with low-code.",
+          "Portfolio of Sriman S — Demo Engineer and Appian developer building enterprise workflow solutions with low-code.",
       },
       { name: "author", content: "Sriman S" },
       { name: "google-site-verification", content: "MujInSKirabePdramEnR0wR6kP39udZuYN5HgQkKz6k" },
       { property: "og:site_name", content: "Sriman S Portfolio" },
       {
         property: "og:title",
-        content: "Sriman S — Associate Technical Consultant & Appian Developer",
+        content: "Sriman S — Demo Engineer & Appian Developer",
       },
       {
         property: "og:description",
@@ -99,7 +99,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Sriman S — Associate Technical Consultant & Appian Developer",
+        content: "Sriman S — Demo Engineer & Appian Developer",
       },
       {
         name: "twitter:description",

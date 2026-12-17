@@ -1,6 +1,6 @@
 # Sriman S — Portfolio
 
-> Portfolio of Sriman S, an Associate Technical Consultant and Appian developer building enterprise low-code workflow solutions.
+> Portfolio of Sriman S, a Demo Engineer and Appian developer building enterprise low-code workflow solutions.
 
 ## Pages
 

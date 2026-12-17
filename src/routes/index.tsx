@@ -6,13 +6,13 @@ const SITE_URL = "https://sriman-portfolio.lovable.app";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sriman S — Associate Technical Consultant & Appian Developer" },
+      { title: "Sriman S — Demo Engineer & Appian Developer" },
       {
         name: "description",
         content:
-          "Portfolio of Sriman S — Associate Technical Consultant at WNS Vuram, building enterprise workflow solutions with Appian.",
+          "Portfolio of Sriman S — Demo Engineer at Appian, building and curating demos on the Appian platform.",
       },
-      { property: "og:title", content: "Sriman S — Associate Technical Consultant" },
+      { property: "og:title", content: "Sriman S — Demo Engineer" },
       {
         property: "og:description",
         content:
@@ -28,8 +28,8 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Person",
           name: "Sriman S",
-          jobTitle: "Associate Technical Consultant",
-          worksFor: { "@type": "Organization", name: "WNS Vuram" },
+          jobTitle: "Demo Engineer",
+          worksFor: { "@type": "Organization", name: "Appian" },
           url: SITE_URL,
         }),
       },

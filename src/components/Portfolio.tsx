@@ -43,6 +43,7 @@ import appian from "@/assets/appian-logo.png";
 import ashokLeyland from "@/assets/ashok-leyland-logo-transparent.png";
 import hrDashboard from "@/assets/hr-analytics-dashboard.png";
 import udemy from "@/assets/udemy-logo.png";
+import kiro from "@/assets/kiro-logo.svg";
 
 const RESUME = "/sriman-resume.pdf";
 const RESUME_FILE_NAME = "Sriman-S-Resume.pdf";
@@ -176,7 +177,8 @@ function BackToTop() {
 
 const journey = [
   { label: "Iamneo", period: "2025", active: false },
-  { label: "WNS Vuram", period: "2026", active: true },
+  { label: "WNS Vuram", period: "2026", active: false },
+  { label: "Appian", period: "2026", active: true },
 ];
 
 function JourneyFlow() {
@@ -274,18 +276,6 @@ function Hero() {
           <span className="absolute bottom-2 right-2 h-3 w-3 border-b-2 border-r-2 border-signal/70" />
         </motion.div>
 
-        <motion.div
-          {...fadeUp}
-          transition={{ ...fadeUp.transition, delay: 0.1 }}
-          className="mt-6 inline-flex items-center gap-2.5 border border-signal/40 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.2em] text-signal"
-        >
-          <span className="relative flex h-1.5 w-1.5">
-            <span className="absolute inline-flex h-full w-full bg-signal pulse-dot" />
-            <span className="relative inline-flex h-1.5 w-1.5 bg-signal" />
-          </span>
-          Status: Open to work
-        </motion.div>
-
         <motion.h1
           {...fadeUp}
           transition={{ ...fadeUp.transition, delay: 0.15 }}
@@ -298,7 +288,7 @@ function Hero() {
           transition={{ ...fadeUp.transition, delay: 0.2 }}
           className="mt-3 font-mono text-sm md:text-base uppercase tracking-[0.15em] text-blueprint-bright"
         >
-          Associate Technical Consultant
+          Demo Engineer
         </motion.p>
         <motion.p
           {...fadeUp}
@@ -372,18 +362,19 @@ function About() {
           className="record-card p-8 md:p-10 space-y-5 text-base md:text-lg leading-relaxed text-ink-soft"
         >
           <p>
-            I am an Associate Technical Consultant with experience in enterprise application
-            development, workflow automation, and business process optimization. My interest in
-            technology began during childhood, driven by curiosity about how software applications
-            are built and how they impact people's daily lives.
+            I am a Demo Engineer with experience in enterprise application development, workflow
+            automation, and business process optimization. My interest in technology began during
+            childhood, driven by curiosity about how software applications are built and how they
+            impact people's daily lives.
           </p>
           <p>
             This passion led me to pursue Computer Science Engineering and build a career in
             software development. I started my professional journey through campus placement at
             IAMNEO, where I gained experience in program management operations and stakeholder
-            coordination. Shortly afterward, I joined WNS Vuram as an Associate Technical
-            Consultant, where I work on Appian-based enterprise applications, workflow automation,
-            and business process optimization.
+            coordination. I then joined WNS Vuram, where I built Appian-based enterprise
+            applications, workflow automation, and business process optimization. Today I am a Demo
+            Engineer at Appian, building and curating the demo assets Solutions Consultants use
+            worldwide.
           </p>
           <p>
             I aspire to grow into Technical Consulting, Business Analysis, and Program Management
@@ -470,6 +461,7 @@ const skills: { title: string; items: SkillItem[] }[] = [
       { name: "Codex", icon: Terminal },
       { name: "Claude Code", icon: SiClaudecode, color: "#DA7756" },
       { name: "MCP", icon: SiModelcontextprotocol },
+      { name: "Kiro IDE", img: kiro },
     ],
   },
 ];
@@ -517,6 +509,20 @@ function Skills() {
 }
 
 const experience = [
+  {
+    logo: appian,
+    role: "Demo Engineer",
+    company: "Appian",
+    period: "November 2026 – Present",
+    current: true,
+    bullets: [
+      "Demo Ingestion & Cataloging: Capture demos built in live sales engagements and ingest them into DemoHub, tagged and discoverable for the global Solutions Consulting team.",
+      "De-branding & Enhancement: De-brand prospect-specific demos and refresh existing ones with the latest Appian features, GTM narratives, and industry trends.",
+      "DemoHub Development: Build features, fix bugs, and improve usability in DemoHub, the Appian application that stores and surfaces demo content.",
+      "Clickable Demos & Artifacts: Produce interactive clickable demos, walkthrough videos, demo scripts, and talk tracks that help SCs adopt assets quickly.",
+      "Collaboration: Partner with Solutions Consultants worldwide, the SPEAR Team, and Presales stakeholders to keep demos aligned with go-to-market priorities.",
+    ],
+  },
   {
     logo: wns,
     role: "Associate Technical Consultant",
